@@ -1,0 +1,35 @@
+# Dataset y modelo entrenado (demasiado pesados para GitHub)
+data/
+backend/model/*.keras
+backend/model/*.h5
+backend/model/*.pth
+
+# Entornos virtuales
+venv/
+env/
+backend/venv/
+frontend/venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Variables de entorno / secretos
+.env
+*.key
+
+# Editor
+.vscode/
+*.swp
+
+# Logs
+*.log
